@@ -58,11 +58,6 @@
             key-positions = <8 7>;
         };
 
-        down_allow {
-            bindings = <&kp DOWN_ARROW>;
-            key-positions = <19 20>;
-        };
-
         pi {
             bindings = <&kp PIPE>;
             key-positions = <8 9>;
@@ -88,8 +83,8 @@
             key-positions = <18 19 20 21>;
         };
 
-        mb3 {
-            bindings = <&mkp MB3>;
+        down_allow {
+            bindings = <&kp DOWN_ARROW>;
             key-positions = <31 32>;
         };
     };
